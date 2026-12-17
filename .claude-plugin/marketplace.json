@@ -9,7 +9,7 @@
     {
       "name": "auftrieb",
       "source": "./",
-      "description": "Publish the App in your folder to your company's Auftrieb installation."
+      "description": "Publish internal apps from Claude Code to your company's Auftrieb Cloud, behind single sign-on with Microsoft Entra ID or Google Workspace. Test first, Live when you confirm."
     }
   ]
 }

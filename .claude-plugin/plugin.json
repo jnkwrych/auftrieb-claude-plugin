@@ -1,7 +1,7 @@
 {
   "name": "auftrieb",
   "version": "0.1.0",
-  "description": "Connects Claude Code to your company's Auftrieb installation, so you can publish the App in your folder behind your company login: Test first, Live when you confirm.",
+  "description": "Publish internal apps from Claude Code to your company's Auftrieb Cloud, behind single sign-on with Microsoft Entra ID or Google Workspace. Test first, Live when you confirm.",
   "author": {
     "name": "Weyrich Technologies GmbH",
     "url": "https://auftrieb.cloud"
@@ -11,11 +11,16 @@
   "repository": "https://github.com/jnkwrych/auftrieb-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "hosting",
-    "deploy",
+    "claude-code",
+    "claude-code-plugin",
+    "mcp",
     "internal-tools",
-    "company-login",
-    "mcp"
+    "deployment",
+    "single-sign-on",
+    "microsoft-entra-id",
+    "google-workspace",
+    "paas",
+    "germany"
   ],
   "userConfig": {
     "connector_address": {

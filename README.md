@@ -1,10 +1,11 @@
 # Auftrieb for Claude Code
 
-Auftrieb runs a company's internal Apps on the company's own server, behind its Microsoft or
-Google login. This plugin connects Claude Code to your company's Auftrieb installation, so you
-can publish the App in your current folder: first to Test, then to Live when you confirm. You
-need an account on an Auftrieb installation; your administrator finds the connector address in
-the panel.
+Auftrieb Cloud hosts the internal apps that employees build with Claude Code, on the company's
+own server in Germany. Apps are internal by default and open only after sign-in with the company
+account (Microsoft Entra ID or Google Workspace). This plugin connects Claude Code to your company's
+installation and publishes the app in your current folder, first as a Test version and as Live when
+you confirm. You need an account on an Auftrieb Cloud installation; learn more at
+[auftrieb.cloud](https://auftrieb.cloud).
 
 ## Install
 
