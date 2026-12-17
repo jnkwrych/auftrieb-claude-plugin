@@ -13,9 +13,10 @@ claude plugin marketplace add jnkwrych/auftrieb-claude-plugin
 claude plugin install auftrieb@auftrieb
 ```
 
-Claude Code asks for your connector address, for example
-`https://panel.example.com/mcp/your-company`. Then type `/mcp`, pick `plugin:auftrieb:auftrieb` and sign in with
-your company account in the browser.
+Then start Claude Code, type `/plugin configure auftrieb@auftrieb` and paste your connector address,
+as shown in the Auftrieb panel under Connect AI tools, for example `https://panel.example.com/mcp/your-company`.
+(Or pass it at install: `claude plugin install auftrieb@auftrieb --config connector_address=<address>`.)
+Then type `/mcp`, pick `plugin:auftrieb:auftrieb` and sign in with your company account in the browser.
 
 ## Use
 
