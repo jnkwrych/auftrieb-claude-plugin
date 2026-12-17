@@ -1,0 +1,28 @@
+{
+  "name": "auftrieb",
+  "version": "0.1.0",
+  "description": "Connects Claude Code to your company's Auftrieb installation, so you can publish the App in your folder behind your company login: Test first, Live when you confirm.",
+  "author": {
+    "name": "Weyrich Technologies GmbH",
+    "url": "https://auftrieb.cloud"
+  },
+  "homepage": "https://auftrieb.cloud",
+  "privacyPolicyUrl": "https://auftrieb.cloud/datenschutz/",
+  "repository": "https://github.com/jnkwrych/auftrieb-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "hosting",
+    "deploy",
+    "internal-tools",
+    "company-login",
+    "mcp"
+  ],
+  "userConfig": {
+    "connector_address": {
+      "type": "string",
+      "title": "Connector address",
+      "description": "Your installation's connector address, as shown in the Auftrieb panel under Connect AI tools, for example https://panel.example.com/mcp/your-company",
+      "required": true
+    }
+  }
+}

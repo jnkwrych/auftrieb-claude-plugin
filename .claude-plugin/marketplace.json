@@ -1,0 +1,15 @@
+{
+  "name": "auftrieb",
+  "owner": {
+    "name": "Weyrich Technologies GmbH",
+    "url": "https://auftrieb.cloud"
+  },
+  "description": "The Auftrieb plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "auftrieb",
+      "source": "./",
+      "description": "Publish the App in your folder to your company's Auftrieb installation."
+    }
+  ]
+}
